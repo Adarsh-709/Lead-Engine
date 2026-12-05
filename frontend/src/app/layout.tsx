@@ -13,24 +13,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "LeadGen Spatial — Global AI Lead Intelligence",
+  title: "Reachable — Signal-led outbound",
   description:
-    "Interactive 3D spatial lead discovery, enrichment, scoring, and AI pitch generation across global markets.",
+    "Reachable watches for buying signals, researches every account, writes a first line that cites the trigger, and runs the sequence from your own inboxes.",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} dark h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="spatial-bg min-h-full flex flex-col text-slate-50 selection:bg-sky-400/30 selection:text-sky-100">
-        {children}
-      </body>
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }
