@@ -1,6 +1,8 @@
 # Lead-Engine
 
-**Lead-Engine** is a full-stack B2B lead intelligence platform combining a **Python 5-stage lead generation pipeline** with an **interactive 3D spatial glassmorphism Next.js frontend**.
+**Lead-Engine** is a full-stack B2B lead intelligence platform combining a **Python 5-stage lead generation pipeline** with a **Next.js frontend**.
+
+- **Live Frontend (Vercel):** https://frontend-eight-ebon-20.vercel.app
 
 ---
 
