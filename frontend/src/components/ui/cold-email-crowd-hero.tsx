@@ -23,43 +23,47 @@ const DEFAULT_DATA: Reach[] = [
 
 const CSS = `
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&display=swap');
-.rch{--base:#f5f9f4;--c1:#b5d98c;--c2:#8cc5a6;--c3:#c6e4f1;--c4:#eef5e2;--ac:46,125,91;--route2:#256b4c;--tint:#e6f1eb;--rline:#cfe4d8;--route:rgb(var(--ac));--panel:#fff;--ink:#37352f;--ink2:#504e49;--muted:#6b6a65}
+.rch{--base:#FFFDF7;--c1:#FDE047;--c2:#F472B6;--c3:#60A5FA;--c4:#FDE047;--ac:17,24,39;--route2:#000000;--tint:#60A5FA;--rline:#FDE047;--route:#111827;--panel:#FFFFFF;--ink:#111827;--ink2:#1F2937;--muted:#374151}
 .rch,.rch *{box-sizing:border-box}
 .rch{position:relative;width:100%;height:100vh;min-height:900px;overflow:hidden;background:var(--base);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .rch a{color:inherit;text-decoration:none}
 .rch .bg{position:absolute;inset:0;overflow:hidden;background:var(--base)}
-.rch .bg i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.18;will-change:transform}
+.rch .bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.22;will-change:transform}
 .rch .b1{left:-14%;top:48%;width:58%;height:84%;background:var(--c1);animation:rch-d1 24s ease-in-out infinite alternate}
 .rch .b2{left:24%;top:58%;width:54%;height:76%;background:var(--c2);animation:rch-d2 28s ease-in-out infinite alternate}
 .rch .b3{right:-16%;top:42%;width:56%;height:88%;background:var(--c3);animation:rch-d3 26s ease-in-out infinite alternate}
 .rch .b4{left:52%;top:52%;width:26%;height:36%;background:var(--c4);animation:rch-d2 20s ease-in-out infinite alternate-reverse}
-.rch .dome{position:absolute;left:-28%;right:-28%;top:-52%;height:112%;border-radius:50%;background:radial-gradient(closest-side,#fff 64%,rgba(255,255,255,.86) 78%,rgba(255,255,255,0) 100%)}
-.rch .grain{position:absolute;inset:0;width:100%;height:100%;opacity:.06}
+.rch .dome{position:absolute;left:-28%;right:-28%;top:-52%;height:112%;border-radius:50%;background:radial-gradient(closest-side,#FFFDF7 64%,rgba(255,253,247,.88) 78%,rgba(255,253,247,0) 100%)}
+.rch .grain{position:absolute;inset:0;width:100%;height:100%;opacity:.04}
 @keyframes rch-d1{to{transform:translate(9%,-7%) scale(1.08)}}
 @keyframes rch-d2{to{transform:translate(-8%,-5%) scale(1.1)}}
 @keyframes rch-d3{to{transform:translate(-7%,6%) scale(1.06)}}
 .rch .fx{position:absolute;z-index:3;left:0;top:0;width:100%;height:100%;pointer-events:none}
 .rch .nav{position:absolute;z-index:10;top:0;left:0;right:0;height:72px}
 .rch .nav .in{max-width:1240px;height:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
-.rch .brand{display:inline-flex;align-items:center;gap:8px;font-size:21px;font-weight:700;letter-spacing:-.02em}
+.rch .brand{display:inline-flex;align-items:center;gap:8px;font-size:21px;font-weight:800;letter-spacing:-.025em;color:#111827}
 .rch .brand img{width:25px;height:28px;display:block}
-.rch .links{display:flex;gap:34px;font-size:14.5px;color:var(--ink2)}
-.rch .links a{opacity:.8;transition:opacity .2s}
-.rch .links a:hover{opacity:1}
-.rch .acts{display:flex;align-items:center;gap:6px}
-.rch .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:10px;border:1px solid rgba(55,53,47,.1);background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--ink);font-size:14.5px;font-weight:500;transition:background .2s,transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .3s}
-.rch .btn:hover{background:#fff}
-.rch .btn.ghost{border-color:transparent;background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
-.rch .btn.pri{border-color:transparent;background:var(--route);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 10px 24px -10px rgba(var(--ac),.75)}
-.rch .btn.pri:hover{background:var(--route2);transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 16px 30px -10px rgba(var(--ac),.8)}
+.rch .links{display:flex;gap:34px;font-size:14.5px;font-weight:600;color:var(--ink2)}
+.rch .links a{opacity:.85;transition:opacity .15s,color .15s}
+.rch .links a:hover{opacity:1;color:#111827}
+.rch .acts{display:flex;align-items:center;gap:10px}
+.rch .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:10px;border:2px solid #111827;background:#FFFDF7;color:#111827;font-size:14px;font-weight:700;box-shadow:4px 4px 0px #111827;transition:transform .12s ease,box-shadow .12s ease,background-color .12s ease}
+.rch .btn:hover{background:#FFFFFF;transform:translate(2px,2px);box-shadow:2px 2px 0px #111827}
+.rch .btn:active{transform:translate(4px,4px);box-shadow:0px 0px 0px #111827}
+.rch .btn.ghost{border-color:transparent;background:transparent;box-shadow:none}
+.rch .btn.ghost:hover{border-color:#111827;background:#60A5FA;transform:translate(0,0);box-shadow:3px 3px 0px #111827}
+.rch .btn.pri{border-color:#111827;background:#FDE047;color:#111827;box-shadow:4px 4px 0px #111827}
+.rch .btn.pri:hover{background:#FEF08A;transform:translate(2px,2px);box-shadow:2px 2px 0px #111827}
+.rch .btn.pri:active{transform:translate(4px,4px);box-shadow:0px 0px 0px #111827}
 .rch .hero{position:absolute;z-index:6;left:0;right:0;top:92px;text-align:center}
 .rch .kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
 .rch .kick i{width:6px;height:6px;border-radius:50%;background:var(--route);box-shadow:0 0 0 4px rgba(var(--ac),.16)}
-.rch h1{margin:18px 0 0;font-family:"Source Serif 4",ui-serif,Georgia,serif;font-size:88px;line-height:1.05;letter-spacing:-2.6px;font-weight:400}
+.rch h1{margin:18px 0 0;font-family:"Source Serif 4",ui-serif,Georgia,serif;font-size:88px;line-height:1.05;letter-spacing:-2.6px;font-weight:600;color:#111827}
 .rch h1 .w{display:inline-block}
-.rch h1 em{font-style:italic;color:var(--route)}
+.rch h1 em{font-style:italic;color:#111827;background:#F472B6;padding:0 .14em;border:2px solid #111827;border-radius:10px;box-shadow:4px 4px 0px #111827;display:inline-block;line-height:1.05}
 .rch .ph{position:relative;white-space:nowrap}
-.rch .ph::after{content:"";position:absolute;z-index:-1;left:-.04em;right:-.04em;bottom:.09em;height:.3em;border-radius:.08em;background:var(--rline);transform:scaleX(0);transform-origin:0 50%;opacity:0}
+.rch .ph::after{content:"";position:absolute;z-index:-1;left:-.04em;right:-.04em;bottom:.09em;height:.34em;border-radius:.08em;background:var(--rline);transform:scaleX(0);transform-origin:0 50%;opacity:0}
+.rch .ph.p2::after{display:none}
 .rch .ph.hit::after{animation:rch-mark 1.8s cubic-bezier(.5,0,.2,1)}
 .rch .ph.lit::after{transform:none;opacity:1}
 @keyframes rch-mark{0%{transform:scaleX(0);opacity:1}28%{transform:scaleX(1);opacity:1}76%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
@@ -67,12 +71,12 @@ const CSS = `
 .rch .ctas{display:flex;justify-content:center;gap:10px;margin-top:26px}
 .rch .ctas .btn{height:48px;padding:0 22px;border-radius:12px;font-size:15.5px;font-weight:600}
 .rch .beacon{position:absolute;z-index:5;left:50%;top:414px;width:60px;height:60px;margin-left:-30px}
-.rch .btile{width:100%;height:100%;border-radius:18px;background:var(--route);display:grid;place-items:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 0 6px rgba(255,255,255,.6),0 0 0 7px rgba(var(--ac),.16),0 18px 34px -12px rgba(var(--ac),.75)}
+.rch .btile{width:100%;height:100%;border-radius:16px;background:#111827;border:2px solid #111827;display:grid;place-items:center;box-shadow:4px 4px 0px #FDE047}
 .rch .btile img{width:27px;height:31px;display:block}
 .rch .compose{position:absolute;z-index:5;left:50%;top:488px;pointer-events:none}
 .rch .cen{position:absolute;left:0;top:0;transform:translateX(-50%);width:max-content}
-.rch .cbox{display:flex;align-items:center;gap:8px;height:30px;max-width:calc(100vw - 24px);padding:0 13px 0 5px;border-radius:999px;background:rgba(255,255,255,.92);border:1px solid rgba(55,53,47,.08);box-shadow:0 14px 30px -14px rgba(30,40,35,.4);font-size:13px;white-space:nowrap;overflow:hidden;transform:scale(0);transform-origin:50% 0}
-.rch .cbox .lab{flex-shrink:0;height:20px;padding:0 8px;border-radius:999px;background:var(--tint);color:var(--route2);font:500 11px/20px "JetBrains Mono",ui-monospace,monospace}
+.rch .cbox{display:flex;align-items:center;gap:8px;height:32px;max-width:calc(100vw - 24px);padding:0 13px 0 5px;border-radius:999px;background:#FFFFFF;border:2px solid #111827;box-shadow:4px 4px 0px #111827;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;transform:scale(0);transform-origin:50% 0}
+.rch .cbox .lab{flex-shrink:0;height:20px;padding:0 8px;border-radius:999px;background:#60A5FA;color:#111827;border:1.5px solid #111827;font:700 11px/17px "JetBrains Mono",ui-monospace,monospace}
 .rch .cbox .txt{overflow:hidden;text-overflow:ellipsis}
 .rch .caret{width:1.5px;height:14px;margin-left:-6px;background:var(--route);animation:rch-blink 1s steps(1) infinite}
 @keyframes rch-blink{50%{opacity:0}}
@@ -81,18 +85,19 @@ const CSS = `
 .rch .pe{width:100%;height:100%;will-change:transform;transform-origin:50% 88%}
 .rch .hp{position:relative;width:100%;height:100%}
 .rch .pw img{display:block;width:100%;height:100%;transition:filter .45s,transform .5s cubic-bezier(.3,1.6,.5,1)}
-.rch .ok{position:absolute;left:64%;top:8%;width:24px;height:24px;border-radius:50%;background:var(--route);box-shadow:0 0 0 2.5px #fff,0 6px 12px -4px rgba(var(--ac),.6);display:grid;place-items:center;transform:scale(0);transition:transform .45s cubic-bezier(.3,1.7,.5,1)}
+.rch .ok{position:absolute;left:64%;top:8%;width:24px;height:24px;border-radius:50%;background:#FDE047;border:2px solid #111827;box-shadow:2px 2px 0px #111827;display:grid;place-items:center;transform:scale(0);transition:transform .45s cubic-bezier(.3,1.7,.5,1)}
 .rch .ok svg{width:13px;height:13px}
+.rch .ok svg path{stroke:#111827}
 .rch .pw.done .ok{transform:scale(1)}
 .rch .tip{position:absolute;z-index:4;left:0;top:0;pointer-events:none;will-change:transform}
 .rch .tip .cen{top:auto;bottom:0}
-.rch .tbox{position:relative;display:flex;align-items:center;gap:8px;height:36px;max-width:calc(100vw - 24px);padding:0 13px 0 7px;border-radius:12px;background:var(--panel);border:1px solid rgba(55,53,47,.08);box-shadow:0 18px 40px -16px rgba(30,40,35,.42),0 2px 6px -2px rgba(30,40,35,.12);font-size:13px;font-weight:600;white-space:nowrap;transform:scale(0);transform-origin:50% 100%}
-.rch .tbox::after{content:"";position:absolute;left:50%;bottom:-5px;width:9px;height:9px;margin-left:-5px;background:var(--panel);border-right:1px solid rgba(55,53,47,.08);border-bottom:1px solid rgba(55,53,47,.08);transform:rotate(45deg)}
-.rch .tbox.reply{font-weight:500}
-.rch .tg{flex-shrink:0;display:inline-flex;align-items:center;height:22px;padding:0 7px;border-radius:6px;font-size:12px;font-weight:500}
-.rch .tg.caution{color:#7a5a12;background:#fbf3db}
-.rch .tg.route{color:rgb(28,107,58);background:rgb(219,237,219)}
-.rch .tg.plain{color:rgb(75,74,71);background:rgb(239,239,237)}
+.rch .tbox{position:relative;display:flex;align-items:center;gap:8px;height:38px;max-width:calc(100vw - 24px);padding:0 13px 0 7px;border-radius:12px;background:var(--panel);border:2px solid #111827;box-shadow:4px 4px 0px #111827;font-size:13px;font-weight:700;color:#111827;white-space:nowrap;transform:scale(0);transform-origin:50% 100%}
+.rch .tbox::after{content:"";position:absolute;left:50%;bottom:-6px;width:10px;height:10px;margin-left:-5px;background:var(--panel);border-right:2px solid #111827;border-bottom:2px solid #111827;transform:rotate(45deg)}
+.rch .tbox.reply{font-weight:600}
+.rch .tg{flex-shrink:0;display:inline-flex;align-items:center;height:22px;padding:0 7px;border-radius:6px;border:1.5px solid #111827;font-size:12px;font-weight:800;color:#111827}
+.rch .tg.caution{color:#111827;background:#FDE047}
+.rch .tg.route{color:#111827;background:#F472B6}
+.rch .tg.plain{color:#111827;background:#60A5FA}
 @media (max-width:1024px){
   .rch .links{gap:20px;font-size:13.5px}
   .rch h1{font-size:clamp(46px,8vw,72px);letter-spacing:-0.03em}
@@ -298,7 +303,7 @@ export function ColdEmailCrowdHero({ brand = "Reachable", data = DEFAULT_DATA, c
       tick(i / 60, 0, true); $(".p1").classList.add("lit");
     } else {
       animate(root.querySelectorAll("h1 .w"), { opacity: [0, 1], y: [28, 0], filter: ["blur(10px)", "blur(0px)"] }, { duration: 0.9, ease: [0.2, 0.7, 0.2, 1], delay: stagger(0.08) });
-      animate(root.querySelectorAll(".kick,.lead,.ctas"), { opacity: [0, 1], y: [16, 0] }, { duration: 0.8, ease: [0.2, 0.7, 0.2, 1], delay: stagger(0.1, { startDelay: 0.25 }) });
+      animate(root.querySelectorAll(".lead,.ctas"), { opacity: [0, 1], y: [16, 0] }, { duration: 0.8, ease: [0.2, 0.7, 0.2, 1], delay: stagger(0.1, { startDelay: 0.25 }) });
       animate(btile, { scale: [0, 1] }, { type: "spring", stiffness: 300, damping: 16, delay: 0.6 });
       animate(crowd, { opacity: [0, 1] }, { duration: 0.9 });
       /* frames can come slowly in a busy tab: let the clock catch up so the loop stays in real time */
@@ -327,10 +332,9 @@ export function ColdEmailCrowdHero({ brand = "Reachable", data = DEFAULT_DATA, c
         <div className="acts"><a className="btn ghost" href="#">Sign in</a><a className="btn pri" href="#">Start free</a></div>
       </div></header>
       <main className="hero">
-        <span className="kick"><i />Signal-led outbound</span>
         <h1><span className="ph p1"><span className="w">Cold</span> <span className="w">emails</span></span> <span className="w">that</span> <span className="ph p2"><em><span className="w">get</span> <span className="w">replies.</span></em></span></h1>
         <p className="lead">{brand} watches for buying signals, researches every account, writes a first line that cites the trigger, and runs the sequence from your own inboxes. One workspace instead of five tools.</p>
-        <div className="ctas"><a className="btn pri" href="#">Start free — 14 days, 300 credits</a><a className="btn" href="#">See how it works</a></div>
+        <div className="ctas"><a className="btn pri" href="#">Start free — 14 days, 300 credits</a></div>
       </main>
       <div className="crowd" aria-hidden="true" />
       <canvas className="fx" aria-hidden="true" />
